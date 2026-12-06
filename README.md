@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="안녕하세요, Moka입니다"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I'm Moka"></picture>
 
 <a href="https://mokas.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" height="42" alt="Website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/mokasdev?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-repos-dark.svg"><img src="assets/link-repos-light.svg" height="42" alt="Repositories"></picture></a>
 

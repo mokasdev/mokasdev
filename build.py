@@ -4,19 +4,19 @@ OUT = os.path.join(os.path.dirname(__file__), "assets")
 
 # ---- 내용 (여기만 고치면 됨) ----
 NAME = "Moka"
-HELLO = "안녕하세요, Moka입니다"
-TAGLINE = "디스코드 봇과 웹 서비스를 만들어요"
-ABOUT = ["Studio Arche에서 디스코드 봇을 만들고 운영해요",
-         "음악 봇, 웹 대시보드, 웹 플레이어까지 직접 개발해요",
-         "AI 도구와 자동화, 백엔드 인프라에 관심이 많아요",
-         "오픈소스 협업은 언제나 환영이에요"]
+HELLO = "Hi, I'm Moka"
+TAGLINE = "I build Discord bots and web services"
+ABOUT = ["Building and running Discord bots at Studio Arche",
+         "Music bots, web dashboards and web players, end to end",
+         "Into AI tooling, automation and backend infrastructure",
+         "Always open to open source collaboration"]
 STACK = [("MAIN", ["Python", "TypeScript", "JavaScript", "Node.js"]),
          ("BOT", ["discord.py", "discord.js", "Lavalink"]),
          ("INFRA", ["Docker", "Supabase", "Vercel", "AWS", "Azure"])]
-PROJECTS = [("Hannibot", "하니봇 오픈소스 레포지토리", "Python"),
-            ("Yomibot", "Cogs·게임·Gemini AI 디스코드 봇", "Python"),
-            ("didit", "AI 코딩·CI용 검증 영수증", "JavaScript"),
-            ("ai-contract", "LLM 출력을 위한 단위 테스트", "TypeScript")]
+PROJECTS = [("Hannibot", "Open source repo of Hanni Bot", "Python"),
+            ("Yomibot", "discord.py bot with games and Gemini AI", "Python"),
+            ("didit", "Verification receipts for AI coding and CI", "JavaScript"),
+            ("ai-contract", "Unit tests for LLM outputs", "TypeScript")]
 LINKS = [("website", "mokas.dev"), ("repos", "Repositories")]
 
 PAL = {
