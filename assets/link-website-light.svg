@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="133.5" height="48" viewBox="0 0 133.5 48" role="img" aria-label="mokas.dev"><title>mokas.dev</title><style>text{font-family:'Google Sans','Pretendard','Apple SD Gothic Neo','Malgun Gothic','Segoe UI',sans-serif}
+.up{animation:up .8s cubic-bezier(.05,.7,.1,1) both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.34,1.56,.64,1) both}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite}
+.spin-r{transform-box:fill-box;transform-origin:center;animation:spin 28s linear infinite reverse}
+.bob{transform-box:fill-box;transform-origin:center;animation:bob 7s ease-in-out infinite}
+.wave{animation:wave 2.4s linear infinite}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-10px) rotate(12deg)}}
+@keyframes wave{from{transform:translateX(0)}to{transform:translateX(-48px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><g class="pop"><rect width="133.5" height="48" rx="24" fill="#c6e7ff"/><path d="M26.0 16.0 L28.5 21.5 L34.0 24.0 L28.5 26.5 L26.0 32.0 L23.5 26.5 L18.0 24.0 L23.5 21.5Z" fill="#001e2d"/><text x="44" y="29" fill="#001e2d" text-anchor="start" style="font-size:15px;font-weight:650;animation-delay:0.00s">mokas.dev</text></g></svg>
