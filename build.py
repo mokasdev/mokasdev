@@ -13,10 +13,10 @@ ABOUT = ["Building and running Discord bots at Studio Arche",
 STACK = [("MAIN", ["Python", "TypeScript", "JavaScript", "Node.js"]),
          ("BOT", ["discord.py", "discord.js", "Lavalink"]),
          ("INFRA", ["Docker", "Supabase", "Vercel", "AWS", "Azure"])]
-PROJECTS = [("Hannibot", "Open source repo of Hanni Bot", "Python"),
-            ("Yomibot", "discord.py bot with games and Gemini AI", "Python"),
-            ("didit", "Verification receipts for AI coding and CI", "JavaScript"),
-            ("ai-contract", "Unit tests for LLM outputs", "TypeScript")]
+PROJECTS = [("didit", "Verification receipts for AI coding and CI", "JavaScript"),
+            ("Mochy-Music", "Contributor to a sleek Android music player", "Kotlin"),
+            ("ai-contract", "Unit tests for LLM outputs", "TypeScript"),
+            ("Mochy-Desktop", "Korean UI for the Rust desktop player", "Rust")]
 LINKS = [("website", "mokas.dev"), ("repos", "Repositories")]
 
 PAL = {
